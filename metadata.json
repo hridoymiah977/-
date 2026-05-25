@@ -1,0 +1,6 @@
+{
+  "name": "একতা স্টোর",
+  "description": "একটি প্রফেশনাল মাল্টি-সার্ভিস সুপার অ্যাপ (Grocery, Food, Fashion, Medicine, Rental Car, Parcel, Home Service এবং AI Smart Assistant)",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
